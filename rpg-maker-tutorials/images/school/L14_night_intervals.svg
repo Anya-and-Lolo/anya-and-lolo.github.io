@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="145" viewBox="0 0 1000 145">
+<style>text{font-family:sans-serif}</style>
+<rect width="1000" height="145" fill="white"/>
+<rect x="35" y="25" width="232.5" height="47" rx="0" fill="#4E9C8C" stroke="white" stroke-width="1.4"/>
+<text x="151.25" y="48" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="white">Night</text>
+<rect x="267.5" y="25" width="465" height="47" rx="0" fill="#E4E8ED" stroke="white" stroke-width="1.4"/>
+<text x="500.0" y="48" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#243746">Day</text>
+<rect x="732.5" y="25" width="232.5" height="47" rx="0" fill="#4E9C8C" stroke="white" stroke-width="1.4"/>
+<text x="848.75" y="48" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="white">Night</text>
+<text x="35" y="91" text-anchor="start" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">00:00</text>
+<text x="267.5" y="91" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">06:00</text>
+<text x="732.5" y="91" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">18:00</text>
+<text x="965" y="91" text-anchor="end" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">24:00</text>
+<text x="500" y="123" text-anchor="middle" dominant-baseline="central" font-size="23" font-weight="700" fill="#243746">Hours &lt; 6   OR   Hours ≥ 18</text>
+</svg>

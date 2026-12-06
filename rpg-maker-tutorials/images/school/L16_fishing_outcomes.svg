@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="181" viewBox="0 0 1000 181">
+<style>text{font-family:sans-serif}</style>
+<rect width="1000" height="181" fill="white"/>
+<rect x="15.0" y="2" width="132.57142857142858" height="87" rx="8" fill="#929CAB" stroke="#929CAB" stroke-width="1.4"/>
+<text x="81.28571428571429" y="19" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="white">1</text>
+<polyline points="75.28571428571429,43 75.28571428571429,66 80.28571428571429,71 88.28571428571429,69 91.28571428571429,62" fill="none" stroke="#243746" stroke-width="2"/>
+<ellipse cx="74.78571428571429" cy="45.5" rx="7.5" ry="4.5" fill="#63DAEE" stroke="#243746" stroke-width="1.4"/>
+<ellipse cx="91.78571428571429" cy="56.5" rx="5.5" ry="3.5" fill="#63DAEE" stroke="#243746" stroke-width="1.4"/>
+<rect x="154.57142857142858" y="2" width="132.57142857142858" height="87" rx="8" fill="#DAA338" stroke="#DAA338" stroke-width="1.4"/>
+<text x="220.8571428571429" y="19" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="white">2</text>
+<rect x="206.8571428571429" y="46" width="28" height="27" rx="2" fill="#F4C44B" stroke="#243746" stroke-width="1.4"/>
+<polyline points="220.8571428571429,45 220.8571428571429,72" fill="none" stroke="#243746" stroke-width="2"/>
+<rect x="203.8571428571429" y="43" width="34" height="6" rx="1" fill="#FFDE66" stroke="#243746" stroke-width="1.4"/>
+<polyline points="220.8571428571429,43 211.8571428571429,34 206.8571428571429,38 220.8571428571429,43 229.8571428571429,34 234.8571428571429,38 220.8571428571429,43" fill="none" stroke="#243746" stroke-width="1.5"/>
+<rect x="294.14285714285717" y="2" width="132.57142857142858" height="87" rx="8" fill="#4E9C8C" stroke="#4E9C8C" stroke-width="1.4"/>
+<text x="360.42857142857144" y="19" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="white">3</text>
+<polygon points="371.42857142857144,57 386.42857142857144,47 386.42857142857144,67" fill="#45C4EA" stroke="#243746" stroke-width="1.4"/>
+<ellipse cx="355.92857142857144" cy="57.0" rx="19.5" ry="12.0" fill="#45C4EA" stroke="#243746" stroke-width="1.4"/>
+<ellipse cx="345.42857142857144" cy="55.0" rx="2.0" ry="2.0" fill="#243746" stroke="#243746" stroke-width="1.4"/>
+<polyline points="358.42857142857144,46 364.42857142857144,39 369.42857142857144,47" fill="none" stroke="#243746" stroke-width="1.5"/>
+<rect x="433.7142857142858" y="2" width="132.57142857142858" height="87" rx="8" fill="#4E9C8C" stroke="#4E9C8C" stroke-width="1.4"/>
+<text x="500.00000000000006" y="19" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="white">4</text>
+<polygon points="511.00000000000006,57 526.0,47 526.0,67" fill="#45C4EA" stroke="#243746" stroke-width="1.4"/>
+<ellipse cx="495.50000000000006" cy="57.0" rx="19.5" ry="12.0" fill="#45C4EA" stroke="#243746" stroke-width="1.4"/>
+<ellipse cx="485.00000000000006" cy="55.0" rx="2.0" ry="2.0" fill="#243746" stroke="#243746" stroke-width="1.4"/>
+<polyline points="498.00000000000006,46 504.00000000000006,39 509.00000000000006,47" fill="none" stroke="#243746" stroke-width="1.5"/>
+<rect x="573.2857142857143" y="2" width="132.57142857142858" height="87" rx="8" fill="#4E9C8C" stroke="#4E9C8C" stroke-width="1.4"/>
+<text x="639.5714285714287" y="19" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="white">5</text>
+<polygon points="650.5714285714287,57 665.5714285714287,47 665.5714285714287,67" fill="#45C4EA" stroke="#243746" stroke-width="1.4"/>
+<ellipse cx="635.0714285714287" cy="57.0" rx="19.5" ry="12.0" fill="#45C4EA" stroke="#243746" stroke-width="1.4"/>
+<ellipse cx="624.5714285714287" cy="55.0" rx="2.0" ry="2.0" fill="#243746" stroke="#243746" stroke-width="1.4"/>
+<polyline points="637.5714285714287,46 643.5714285714287,39 648.5714285714287,47" fill="none" stroke="#243746" stroke-width="1.5"/>
+<rect x="712.8571428571429" y="2" width="132.57142857142858" height="87" rx="8" fill="#4E9C8C" stroke="#4E9C8C" stroke-width="1.4"/>
+<text x="779.1428571428572" y="19" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="white">6</text>
+<polygon points="790.1428571428572,57 805.1428571428572,47 805.1428571428572,67" fill="#45C4EA" stroke="#243746" stroke-width="1.4"/>
+<ellipse cx="774.6428571428572" cy="57.0" rx="19.5" ry="12.0" fill="#45C4EA" stroke="#243746" stroke-width="1.4"/>
+<ellipse cx="764.1428571428572" cy="55.0" rx="2.0" ry="2.0" fill="#243746" stroke="#243746" stroke-width="1.4"/>
+<polyline points="777.1428571428572,46 783.1428571428572,39 788.1428571428572,47" fill="none" stroke="#243746" stroke-width="1.5"/>
+<rect x="852.4285714285716" y="2" width="132.57142857142858" height="87" rx="8" fill="#929CAB" stroke="#929CAB" stroke-width="1.4"/>
+<text x="918.7142857142859" y="19" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="white">7</text>
+<polyline points="912.7142857142859,43 912.7142857142859,66 917.7142857142859,71 925.7142857142859,69 928.7142857142859,62" fill="none" stroke="#243746" stroke-width="2"/>
+<ellipse cx="912.2142857142859" cy="45.5" rx="7.5" ry="4.5" fill="#63DAEE" stroke="#243746" stroke-width="1.4"/>
+<ellipse cx="929.2142857142859" cy="56.5" rx="5.5" ry="3.5" fill="#63DAEE" stroke="#243746" stroke-width="1.4"/>
+<text x="166" y="107" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="400" fill="#243746">Fish</text>
+<text x="166" y="131" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#243746">4/7 = 57.1%</text>
+<text x="500" y="107" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="400" fill="#243746">No bite</text>
+<text x="500" y="131" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#243746">2/7 = 28.6%</text>
+<text x="834" y="107" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="400" fill="#243746">Treasure/boot</text>
+<text x="834" y="131" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#243746">1/7 = 14.3%</text>
+<text x="500" y="163" text-anchor="middle" dominant-baseline="central" font-size="17" font-weight="400" fill="#243746">Uniform 1–7 · Roll 2: treasure once, then Old Boot</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140">
+<style>text{font-family:sans-serif}</style>
+<rect width="1000" height="140" fill="white"/>
+<rect x="15" y="21" width="230" height="76" rx="9" fill="#EFF5F4" stroke="#CBD5D9" stroke-width="1.4"/>
+<text x="130.0" y="47" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#243746">Roll 2</text>
+<text x="130.0" y="76" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">First time</text>
+<polyline points="255,59 300,59" fill="none" stroke="#243746" stroke-width="2"/>
+<polyline points="291,54 300,59 291,64" fill="none" stroke="#243746" stroke-width="2"/>
+<rect x="315" y="21" width="235" height="76" rx="9" fill="#4E9C8C" stroke="#4E9C8C" stroke-width="1.4"/>
+<text x="432.5" y="47" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="white">Treasure</text>
+<text x="432.5" y="76" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="white">Treasure Found ON</text>
+<polyline points="560,59 605,59" fill="none" stroke="#243746" stroke-width="2"/>
+<polyline points="596,54 605,59 596,64" fill="none" stroke="#243746" stroke-width="2"/>
+<rect x="620" y="21" width="365" height="76" rx="9" fill="#EFF5F4" stroke="#CBD5D9" stroke-width="1.4"/>
+<text x="802.5" y="47" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#243746">Later roll 2</text>
+<text x="802.5" y="76" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">Give Old Boot</text>
+<text x="500" y="121" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">A global switch remembers the claim</text>
+</svg>

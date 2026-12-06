@@ -1,0 +1,7 @@
+# Not part of the website
+*.bat
+Thumbs.db
+desktop.ini
+rpg-maker-tutorials/downloads/
+# Lounge is hidden for now: delete this line when it is ready to go online
+lolos-lounge.html

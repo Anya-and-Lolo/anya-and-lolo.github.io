@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="164" viewBox="0 0 1000 164">
+<style>text{font-family:sans-serif}</style>
+<rect width="1000" height="164" fill="white"/>
+<text x="20" y="15" text-anchor="start" dominant-baseline="central" font-size="19" font-weight="400" fill="#243746">Example: A ON; Quest OFF</text>
+<rect x="20" y="37" width="280" height="87" rx="9" fill="#EFF5F4" stroke="#CBD5D9" stroke-width="1.4"/>
+<text x="160" y="56" text-anchor="middle" dominant-baseline="central" font-size="21" font-weight="700" fill="#243746">Page 1</text>
+<text x="160" y="83" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">No condition</text>
+<text x="160" y="108" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="400" fill="#243746">Meets</text>
+<rect x="360" y="37" width="280" height="87" rx="9" fill="#4E9C8C" stroke="#4E9C8C" stroke-width="1.4"/>
+<text x="500" y="56" text-anchor="middle" dominant-baseline="central" font-size="21" font-weight="700" fill="white">Page 2</text>
+<text x="500" y="83" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="white">A ON</text>
+<text x="500" y="108" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="400" fill="white">Meets and active</text>
+<rect x="700" y="37" width="280" height="87" rx="9" fill="#F0F1F4" stroke="#CBD5D9" stroke-width="1.4"/>
+<text x="840" y="56" text-anchor="middle" dominant-baseline="central" font-size="21" font-weight="700" fill="#243746">Page 3</text>
+<text x="840" y="83" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">Quest ON</text>
+<text x="840" y="108" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="400" fill="#243746">Not met</text>
+<text x="500" y="146" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">Run the highest numbered qualifying page</text>
+</svg>

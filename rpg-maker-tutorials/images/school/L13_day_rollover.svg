@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130">
+<style>text{font-family:sans-serif}</style>
+<rect width="1000" height="130" fill="white"/>
+<rect x="20" y="15" width="265" height="78" rx="9" fill="#EFF5F4" stroke="#CBD5D9" stroke-width="1.4"/>
+<text x="152.5" y="42" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#243746">Day 4</text>
+<text x="152.5" y="71" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">23:59:58</text>
+<polyline points="295,54 355,54" fill="none" stroke="#243746" stroke-width="2"/>
+<polyline points="346,49 355,54 346,59" fill="none" stroke="#243746" stroke-width="2"/>
+<text x="325" y="110" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="400" fill="#243746">+1 tick</text>
+<rect x="370" y="15" width="265" height="78" rx="9" fill="#EFF5F4" stroke="#CBD5D9" stroke-width="1.4"/>
+<text x="502.5" y="42" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#243746">Day 4</text>
+<text x="502.5" y="71" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">23:59:59</text>
+<polyline points="645,54 705,54" fill="none" stroke="#243746" stroke-width="2"/>
+<polyline points="696,49 705,54 696,59" fill="none" stroke="#243746" stroke-width="2"/>
+<text x="675" y="110" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="400" fill="#243746">+1 tick</text>
+<rect x="720" y="15" width="260" height="78" rx="9" fill="#4E9C8C" stroke="#4E9C8C" stroke-width="1.4"/>
+<text x="850.0" y="42" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="white">Day 5</text>
+<text x="850.0" y="71" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="white">00:00:00</text>
+</svg>

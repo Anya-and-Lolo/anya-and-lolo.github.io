@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Teacher Lolo&#x27;s School — Free RPG Maker Lessons, Quizzes &amp; Homework | Anya &amp; Lolo</title>
+    <meta name="description" content="Teacher Lolo&#x27;s School: 20 free bite-sized RPG Maker MZ/MV lessons with quizzes, homework, bug-hunting cards and a final project." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Teacher Lolo&#x27;s School — Free RPG Maker Lessons, Quizzes &amp; Homework | Anya &amp; Lolo" />
+    <meta property="og:description" content="Teacher Lolo&#x27;s School: 20 free bite-sized RPG Maker MZ/MV lessons with quizzes, homework, bug-hunting cards and a final project." />
+    <meta property="og:url" content="https://anya-and-lolo.github.io/rpg-maker-tutorials/teacher-lolo-school.html" />
+    <meta property="og:image" content="https://anya-and-lolo.github.io/rpg-maker-tutorials/images/teacher-lolo-school-banner.jpg" />
+    <meta property="og:image:width" content="1104">
+    <meta property="og:image:height" content="622">
+    <meta property="og:site_name" content="Anya &amp; Lolo" />
+    <meta name="twitter:site" content="@Anya_and_Lolo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Teacher Lolo&#x27;s School — Free RPG Maker Lessons, Quizzes &amp; Homework | Anya &amp; Lolo" />
+    <meta name="twitter:description" content="Teacher Lolo&#x27;s School: 20 free bite-sized RPG Maker MZ/MV lessons with quizzes, homework, bug-hunting cards and a final project." />
+    <meta name="twitter:image" content="https://anya-and-lolo.github.io/rpg-maker-tutorials/images/teacher-lolo-school-banner.jpg" />
+    <link rel="canonical" href="https://anya-and-lolo.github.io/rpg-maker-tutorials/teacher-lolo-school.html" />
+    <meta name="theme-color" content="#f4184c" />
+    <link rel="icon" href="../favicon.ico?v=1" sizes="any">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico?v=1">
+    <link rel="apple-touch-icon" href="../icon.jpg" />
+    <link rel="stylesheet" href="../css/tutorial.css">
+    <script src="../js/tutorial.js" defer></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-127GP5TNHG"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-127GP5TNHG');
+    </script>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Teacher Lolo's School — RPG Maker MZ/MV lessons",
+  "description": "Free RPG Maker lessons with quizzes, homework, debugging cards and a final project.",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "educationalLevel": "Beginner",
+  "provider": {
+    "@type": "Organization",
+    "name": "Anya & Lolo",
+    "url": "https://anya-and-lolo.github.io/"
+  },
+  "url": "https://anya-and-lolo.github.io/rpg-maker-tutorials/teacher-lolo-school.html"
+}
+    </script>
+    <style>
+
+    /* ===== Teacher Lolo's School (page-specific) ===== */
+    .u1{ --u:#0d9488; --uL:rgba(13,148,136,.10); }
+    .u2{ --u:#2f7fe6; --uL:rgba(55,147,255,.10); }
+    .u3{ --u:#d17f00; --uL:rgba(245,166,35,.14); }
+    .u4{ --u:#7c4dea; --uL:rgba(138,92,246,.10); }
+    .schoolHero{ text-align:center; }
+    .schoolLolo{ width:104px; height:auto; display:block; margin:0 auto 2px; }
+    .heroZh{ font-size:20px; font-weight:800; color:#56606e; margin:2px 0 0; }
+    .btnGhost{ background:#fff; border:1px solid var(--border); }
+    .langBar{ display:flex; justify-content:center; margin-top:14px; }
+    .langToggle{ display:inline-flex; gap:4px; padding:4px; border-radius:999px; background:#fff; border:1px solid var(--border); }
+    .langToggle button{ border:0; background:transparent; font:inherit; font-weight:800; font-size:14px; padding:7px 14px; border-radius:999px; cursor:pointer; color:rgba(27,27,27,.7); }
+    .langToggle button[aria-pressed="true"]{ background:var(--brand); color:#fff; }
+    .cmdChip{ display:inline-block; font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace; font-size:12.5px; line-height:1.3; padding:4px 8px; border-radius:8px; background:#1f2433; color:#fff; white-space:nowrap; }
+    .pill{ display:inline-flex; align-items:center; gap:6px; font-size:12.5px; font-weight:800; padding:5px 11px; border-radius:999px; background:var(--uL, rgba(244,24,76,.10)); color:var(--u, var(--brand)); text-decoration:none; }
+    a.pill:hover{ text-decoration:none; filter:brightness(.96); }
+    .cmdTable{ width:100%; border-collapse:collapse; margin-top:10px; font-size:14.5px; }
+    .cmdTable th, .cmdTable td{ text-align:left; padding:8px 10px; border-bottom:1px solid #eceef2; vertical-align:top; }
+    .cmdTable th{ font-size:12px; text-transform:uppercase; letter-spacing:.6px; color:rgba(27,27,27,.6); }
+    .cmdTable td:first-child{ width:1%; white-space:nowrap; }
+    .tableWrap{ overflow-x:auto; }
+    @media print{
+      .topbar, .tocCard, .footerV2, .langBar, .lightbox, .noPrint{ display:none !important; }
+      body::before, body::after{ display:none !important; }
+      .card{ box-shadow:none !important; break-inside:avoid-page; }
+    }
+
+
+    .flowCard{ border:1px solid var(--border); border-radius:14px; background:#fff; padding:16px; margin-top:12px; }
+    .flowTitle{ font-weight:800; font-size:15.5px; margin:0 0 12px; color:#1d2433; }
+    .flowTiles{ display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+    .flowTile{ position:relative; border-radius:12px; color:#fff; padding:12px 8px 11px; text-align:center; background:var(--u); }
+    .flowTile b{ display:block; font-size:20px; line-height:1; }
+    .flowTile .ic{ display:block; font-size:26px; line-height:1; margin:8px 0 6px; }
+    .flowTile .nm{ display:block; font-weight:800; font-size:14.5px; }
+    .flowTile .nm.zh{ color:#fff; opacity:.9; font-size:13px; font-weight:700; }
+    html[data-lang="both"] .flowTile span.en + span.zh::before{ content:""; }
+    .flowTile .cmd{ display:inline-block; margin-top:7px; font-size:12.5px; font-weight:700; background:rgba(0,0,0,.16); border-radius:6px; padding:2px 8px; }
+    .flowTile:not(:last-child)::after{ content:"\279C"; position:absolute; right:-10px; top:50%; transform:translateY(-50%); color:#9aa3b2; font-size:13px; }
+    .flowLegend{ list-style:none; margin:12px 0 0; padding:0; }
+    .flowLegend li{ display:flex; align-items:baseline; gap:10px; padding:7px 0; font-size:15px; border-top:1px solid #f0f1f4; }
+    .flowLegend .dot{ width:11px; height:11px; border-radius:50%; flex:none; background:var(--u); position:relative; top:1px; }
+    .flowLegend .txt{ flex:1; }
+    .flowLegend .val{ white-space:nowrap; font-size:13.5px; color:rgba(27,27,27,.6); }
+    .flowLegend .zh{ display:block; font-size:13.5px; }
+    html[data-lang="both"] .flowLegend span.en + span.zh::before{ content:""; }
+    .flowNote{ font-size:13px; color:rgba(27,27,27,.62); margin-top:10px; }
+    @media(max-width:640px){ .flowTiles{ grid-template-columns:repeat(2,1fr); } .flowTile::after{ display:none; } }
+
+    .unitGrid{ display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:12px; }
+    @media(max-width:720px){ .unitGrid{ grid-template-columns:1fr; } }
+    .unitCard{ border-radius:14px; border:1px solid var(--border); background:#fff; overflow:hidden; display:flex; flex-direction:column; }
+    .unitHead{ background:var(--u); color:#fff; padding:10px 14px; }
+    .unitHead .no{ font-weight:900; font-size:12px; letter-spacing:1.2px; opacity:.9; text-transform:uppercase; }
+    .unitHead .t{ display:block; font-weight:900; font-size:18px; line-height:1.25; }
+    .unitHead .zh{ color:#fff; opacity:.92; }
+    .unitList{ list-style:none; margin:0; padding:6px; flex:1; }
+    .unitList a{ display:grid; grid-template-columns:36px 1fr; column-gap:6px; padding:7px 8px; border-radius:10px; text-decoration:none; color:#1d2433; }
+    .unitList a:hover{ background:var(--uL); text-decoration:none; }
+    .unitList .id{ font-weight:900; color:var(--u); font-size:13px; padding-top:1px; }
+    .unitList .nm{ font-weight:700; font-size:14.5px; line-height:1.35; }
+    .unitList .nm .zh{ font-weight:600; font-size:13.5px; }
+    html[data-lang="both"] .unitList span.en + span.zh::before{ content:""; }
+    html[data-lang="both"] .unitList .nm .zh{ display:block; }
+    .unitFoot{ padding:4px 12px 12px; display:flex; flex-wrap:wrap; gap:6px; }
+
+    .practiseGrid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:10px; margin-top:12px; }
+    .practise{ border:1px solid var(--border); border-radius:12px; background:#fff; padding:12px; }
+    .practise .ic{ font-size:22px; line-height:1; }
+    .practise h3{ margin:6px 0 2px; font-size:15.5px; color:#1d2433; }
+    .practise h3 .zh{ font-size:13.5px; }
+    .practise p{ margin:0; font-size:13.5px; color:rgba(27,27,27,.68); line-height:1.45; }
+
+    .mapGrid{ margin-top:12px; border:1px solid var(--border); border-radius:14px; background:#fff; padding:14px; }
+    .mapHead, .mapRow{ display:grid; grid-template-columns:170px repeat(20, minmax(0,1fr)); gap:3px; align-items:center; }
+    .mapHead span{ font-size:10.5px; font-weight:800; color:rgba(27,27,27,.5); text-align:center; }
+    .mapRow{ margin-top:7px; }
+    .mapRow > a{ font-weight:800; font-size:14px; color:#1d2433; text-decoration:none; padding-right:6px; }
+    .mapRow > a:hover{ color:var(--brand); }
+    .mapCell{ height:24px; border-radius:6px; background:#eef0f4; }
+    .mapCell.on{ background:var(--u); }
+    .mapLegend{ display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+    @media(max-width:640px){
+      .mapHead, .mapRow{ grid-template-columns:repeat(20, minmax(0,1fr)); }
+      .mapHead .lbl{ display:none; }
+      .mapRow > a{ grid-column:1 / -1; padding:0 0 3px; }
+      .mapHead span{ font-size:0; } .mapHead span:nth-child(5n+2){ font-size:9.5px; }
+      .mapCell{ height:18px; border-radius:4px; }
+    }
+
+    .peekGrid{ display:grid; gap:14px; margin-top:12px; }
+    .peekItem{ border:1px solid var(--border); border-radius:14px; background:#fff; padding:12px; }
+    .peekItem img{ width:100%; height:auto; display:block; cursor:zoom-in; }
+    .peekItem figcaption{ margin-top:8px; font-size:14px; color:rgba(27,27,27,.72); }
+    .peekItem figcaption b{ color:#1d2433; }
+
+    .joinSteps .step{ margin-top:12px; }
+    .faqList{ display:grid; gap:10px; margin-top:12px; }
+
+    </style>
+  </head>
+  <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar topbarV2">
+      <div class="topbarInner">
+
+        <a class="brandV2" href="../" aria-label="Anya & Lolo home">
+          <span class="brandText">
+            <span class="brandTitle">RPG Maker Resources</span>
+            <span class="brandSub">Tutorials • Game Development</span>
+          </span>
+        </a>
+
+        <nav class="nav navV2" aria-label="Primary">
+          <div class="navPrimary">
+
+            <a class="navlink navlinkV2" href="../">
+              <span class="navIcon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+              </span>
+              Home
+            </a>
+
+            <a class="navlink navlinkV2" href="../redeem.html">
+              <span class="navIcon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+              </span>
+              Rewards
+            </a>
+
+
+          <span class="navBreak" aria-hidden="true"></span>
+
+            <div class="navDrop">
+              <button class="navlink navlinkV2 navDropBtn is-current" type="button" aria-haspopup="true" aria-expanded="false">
+                <span class="navIcon hatIcon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 10v6"/></svg>
+                </span>
+                Tutorials
+                <span class="navChev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+              </button>
+              <div class="navDropMenu" role="menu" aria-label="Tutorials">
+                <a class="dropItem" role="menuitem" href="./index.html">
+                  <span class="dropIcon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 10v6"/></svg>
+                  </span>
+                  <span class="dropText">
+                    <span class="dropTitle">RPG Maker Tutorials</span>
+                    <span class="dropSub">Step-by-step guides &amp; lessons</span>
+                  </span>
+                </a>
+              <a class="dropItem" role="menuitem" href="./teacher-lolo-school.html">
+                <span class="dropIcon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
+                </span>
+                <span class="dropText">
+                  <span class="dropTitle">Teacher Lolo&#39;s School</span>
+                  <span class="dropSub">Lessons, quizzes &amp; homework</span>
+                </span>
+              </a>
+                <a class="dropItem" role="menuitem" href="../wolf-rpg-editor-tutorials/">
+                  <span class="dropIcon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3l3.8 3.3A8 8 0 0 1 12 5a8 8 0 0 1 4.2 1.3L20 3l-1 6.2A7 7 0 0 1 12 19a7 7 0 0 1-7-9.8z"/><path d="M9 11h.01M15 11h.01"/><path d="m12 14-1 1h2z"/></svg>
+                  </span>
+                  <span class="dropText">
+                    <span class="dropTitle">WOLF RPG Editor</span>
+                    <span class="dropSub">Download &amp; English guide</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <div class="navDrop">
+              <button class="navlink navlinkV2 navDropBtn" type="button" aria-haspopup="true" aria-expanded="false">
+                <span class="navIcon handIcon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 12h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 14"/><path d="m7 18 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 13 6 6"/></svg>
+                </span>
+                Resources
+                <span class="navChev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+              </button>
+              <div class="navDropMenu navDropMenu--right" role="menu" aria-label="Resources">
+                <a class="dropItem" role="menuitem" href="https://anya-and-lolo.itch.io/" target="_blank" rel="noopener">
+                  <span class="dropIcon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                  </span>
+                  <span class="dropText">
+                    <span class="dropTitle">RPG Maker Systems</span>
+                    <span class="dropSub">Smart Systems on itch.io</span>
+                  </span>
+                </a>
+                <a class="dropItem" role="menuitem" href="https://anya-and-lolo.itch.io/rpg-maker-plugins-for-mz-mv" target="_blank" rel="noopener">
+                  <span class="dropIcon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5 L10.4 5 A2 2 0 1 1 13.6 5 L19 5 L19 10.4 A2 2 0 1 0 19 13.6 L19 19 L13.6 19 A2 2 0 1 1 10.4 19 L5 19 L5 13.6 A2 2 0 1 0 5 10.4 Z"/></svg>
+                  </span>
+                  <span class="dropText">
+                    <span class="dropTitle">RPG Maker Plugins</span>
+                    <span class="dropSub">Plugins for RPG Maker MV/MZ</span>
+                  </span>
+                </a>
+                <a class="dropItem" role="menuitem" href="https://anyalolo.substack.com/" target="_blank" rel="noopener">
+                  <span class="dropIcon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8z"/></svg>
+                  </span>
+                  <span class="dropText">
+                    <span class="dropTitle">RPG Maker Digest</span>
+                    <span class="dropSub">Free plugins, assets and game dev tips!</span>
+                  </span>
+                </a>
+                <a class="dropItem" role="menuitem" href="https://rpgmakerhub.forumotion.com/" target="_blank" rel="noopener">
+                  <span class="dropIcon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  </span>
+                  <span class="dropText">
+                    <span class="dropTitle">RPG Maker Hub</span>
+                    <span class="dropSub">Ask questions &amp; meet fellow devs</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap" id="main">
+      <section class="hero">
+
+        <div class="card schoolHero">
+          <img class="schoolLolo" src="../images/teacher-lolo.png" width="268" height="233" alt="Teacher Lolo, a round little parrot, waving hello">
+          <h1 class="heroH1">
+            <span class="heroH1Main">Teacher Lolo&#39;s School</span>
+            <span class="heroH1Sub">Free RPG Maker lessons</span>
+          </h1>
+          <p class="subtitle">Bite-sized RPG Maker lessons with quizzes, homework and bug-hunting cards. Learn one idea at a time: read it, check it, build it, test it.</p>
+          <div class="tagRow">
+            <span class="tag">MZ &amp; MV</span><span class="tag">Beginner → Intermediate</span><span class="tag">20 lessons</span><span class="tag">96 questions</span><span class="tag">Free</span>
+          </div>
+          <div class="miniRow center">
+            <a class="btn btnPrimary" id="continueBtn" href="./teacher-lolo-workbook.html#L01">Start with Lesson 1 <span class="barr">➜</span></a>
+            <a class="btn btnGhost" href="./workbook/teacher-lolo-student-workbook.pdf" download>Download the PDF workbook</a>
+          </div>
+          <p class="muted" id="progNote" style="text-align:center; margin:8px 0 0; font-weight:700"></p>
+          
+        </div>
+
+        <div class="tutorialGrid">
+          <div>
+
+            <div class="card" id="how" data-section-track="How it works" style="margin:18px 0">
+              <h2 class="sectionTitle">How a lesson works</h2>
+              <div class="lead" style="margin-top:6px">Every lesson is small on purpose. Learn one idea, check it, build it, test it. Then take a break, or keep going.</div>
+              <div class="flowCard" role="img" aria-label="How a lesson works: 1 Learn, 2 Quiz, 3 Build, 4 Check.">
+                <p class="flowTitle">One lesson, four little steps</p>
+                <div class="flowTiles"><div class="flowTile u1"><b>1</b><span class="ic" aria-hidden="true">📖</span><span class="nm en">Learn</span><span class="cmd">Read one idea</span></div><div class="flowTile u2"><b>2</b><span class="ic" aria-hidden="true">✏️</span><span class="nm en">Quiz</span><span class="cmd">3 questions</span></div><div class="flowTile u3"><b>3</b><span class="ic" aria-hidden="true">🛠️</span><span class="nm en">Build</span><span class="cmd">Make it yourself</span></div><div class="flowTile u4"><b>4</b><span class="ic" aria-hidden="true">✅</span><span class="nm en">Check</span><span class="cmd">Test it works</span></div></div>
+                <ul class="flowLegend"><li class="u1"><span class="dot"></span><span class="txt">Read one small idea, with a picture when it helps.</span><span class="val">1 idea</span></li><li class="u2"><span class="dot"></span><span class="txt">Answer three questions and get instant feedback.</span><span class="val">3 questions</span></li><li class="u3"><span class="dot"></span><span class="txt">Make the mechanic in your own project.</span><span class="val">1 build</span></li><li class="u4"><span class="dot"></span><span class="txt">Run the pass check, then try the stretch task.</span><span class="val">+ stretch</span></li></ul>
+                <p class="flowNote">Notes, hints and retries are welcome. No streaks, no rankings, no penalties. A lower retry never erases a pass.</p>
+              </div>
+            </div>
+
+            <div class="card" id="route" data-section-track="Learning route" style="margin:18px 0">
+              <h2 class="sectionTitle">Your learning route</h2>
+              <div class="lead" style="margin-top:6px">Four units, five lessons each. Start anywhere: every lesson stays open, and Teacher Lolo simply suggests the next one.</div>
+              <div class="unitGrid"><div class="unitCard u1">
+                  <div class="unitHead"><span class="no">Unit 1</span><span class="t"><span>Foundations</span></span></div>
+                  <ul class="unitList"><li><a href="./teacher-lolo-workbook.html#L01"><span class="id">L01</span><span class="nm"><span>Switches and variables</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L02"><span class="id">L02</span><span class="nm"><span>Memory for one event</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L03"><span class="id">L03</span><span class="nm"><span>Choosing an event page</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L04"><span class="id">L04</span><span class="nm"><span>Choosing a trigger</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L05"><span class="id">L05</span><span class="nm"><span>Conditional branches and Else</span></span></a></li></ul>
+                  <div class="unitFoot"><a class="pill" href="./teacher-lolo-workbook.html#E01">📝 <span>Review exam E01</span></a></div>
+                </div><div class="unitCard u2">
+                  <div class="unitHead"><span class="no">Unit 2</span><span class="t"><span>Events and display</span></span></div>
+                  <ul class="unitList"><li><a href="./teacher-lolo-workbook.html#L06"><span class="id">L06</span><span class="nm"><span>A one-time chest</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L07"><span class="id">L07</span><span class="nm"><span>Stopping an Autorun</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L08"><span class="id">L08</span><span class="nm"><span>Reusing Common Events</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L09"><span class="id">L09</span><span class="nm"><span>Passage and counters</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L10"><span class="id">L10</span><span class="nm"><span>Variables inside messages</span></span></a></li></ul>
+                  <div class="unitFoot"><a class="pill" href="./teacher-lolo-workbook.html#E02">📝 <span>Review exam E02</span></a></div>
+                </div><div class="unitCard u3">
+                  <div class="unitHead"><span class="no">Unit 3</span><span class="t"><span>Game time</span></span></div>
+                  <ul class="unitList"><li><a href="./teacher-lolo-workbook.html#L11"><span class="id">L11</span><span class="nm"><span>Seconds and minutes</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L12"><span class="id">L12</span><span class="nm"><span>Wait and clock speed</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L13"><span class="id">L13</span><span class="nm"><span>Hours and days</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L14"><span class="id">L14</span><span class="nm"><span>Conditions across midnight</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L15"><span class="id">L15</span><span class="nm"><span>Pictures and live displays</span></span></a></li></ul>
+                  <div class="unitFoot"><a class="pill" href="./teacher-lolo-workbook.html#E03">📝 <span>Review exam E03</span></a></div>
+                </div><div class="unitCard u4">
+                  <div class="unitHead"><span class="no">Unit 4</span><span class="t"><span>Game systems</span></span></div>
+                  <ul class="unitList"><li><a href="./teacher-lolo-workbook.html#L16"><span class="id">L16</span><span class="nm"><span>Random results and testing</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L17"><span class="id">L17</span><span class="nm"><span>Rewards and persistent state</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L18"><span class="id">L18</span><span class="nm"><span>Cleanup on every exit</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L19"><span class="id">L19</span><span class="nm"><span>Separate relationship values</span></span></a></li><li><a href="./teacher-lolo-workbook.html#L20"><span class="id">L20</span><span class="nm"><span>One-time milestones</span></span></a></li></ul>
+                  <div class="unitFoot"><a class="pill" href="./teacher-lolo-workbook.html#E04">📝 <span>Review exam E04</span></a></div>
+                </div></div>
+              <div class="miniRow" style="margin-top:12px">
+                <a class="pill" href="./teacher-lolo-workbook.html#debug">🐞 <span>Debug cards D01–D08</span></a>
+                <a class="pill" href="./teacher-lolo-workbook.html#P01">🏝️ <span>Final project P01</span></a>
+                <a class="pill" href="./teacher-lolo-workbook.html#map">🗺️ <span>Learning map</span></a>
+              </div>
+            </div>
+
+            <div class="card" id="practise" data-section-track="Ways to practise" style="margin:18px 0">
+              <h2 class="sectionTitle">Seven ways to practise</h2>
+              <div class="lead" style="margin-top:6px">Not just quizzes. Each format trains a different game-dev muscle.</div>
+              <div class="practiseGrid">
+                <div class="practise"><div class="ic" aria-hidden="true">🧠</div><h3>Knowledge Quiz</h3><p>Three quick questions after each lesson, plus four review exams.</p></div><div class="practise"><div class="ic" aria-hidden="true">🐞</div><h3>Find the Bug</h3><p>Read a short event and spot what goes wrong.</p></div><div class="practise"><div class="ic" aria-hidden="true">🔮</div><h3>Predict the Result</h3><p>Work out what the event really does before you run it.</p></div><div class="practise"><div class="ic" aria-hidden="true">🛠️</div><h3>Build It Yourself</h3><p>Recreate the mechanic in your own project.</p></div><div class="practise"><div class="ic" aria-hidden="true">🎨</div><h3>Make It Your Own</h3><p>A stretch task for every homework.</p></div><div class="practise"><div class="ic" aria-hidden="true">🔧</div><h3>Fix It</h3><p>Eight repair tasks for faulty event logic.</p></div><div class="practise"><div class="ic" aria-hidden="true">✅</div><h3>Test It</h3><p>Clear pass checks, so you know it really works.</p></div>
+              </div>
+            </div>
+
+            <div class="card" id="peek" data-section-track="A peek inside" style="margin:18px 0">
+              <h2 class="sectionTitle">A peek inside</h2>
+              <div class="lead" style="margin-top:6px">Little diagrams explain the tricky parts. Click one to enlarge it.</div>
+              <div class="peekGrid"><figure class="peekItem" style="margin:0">
+                  <img data-lb="1" src="images/school/L03_page_priority.svg" width="1000" height="164" loading="lazy" alt="With A ON and Quest OFF, pages 1 and 2 qualify, page 3 does not, so page 2 runs.">
+                  <figcaption><b>L03 · Choosing an event page</b><br>With A ON and Quest OFF, pages 1 and 2 qualify, page 3 does not, so page 2 runs.</figcaption>
+                </figure><figure class="peekItem" style="margin:0">
+                  <img data-lb="1" src="images/school/L16_fishing_outcomes.svg" width="1000" height="181" loading="lazy" alt="Uniform roll 1–7: 1 and 7 are no bite; 3–6 are fish. Roll 2 gives treasure once, then Old Boot. Probabilities are 4/7 fish, 2/7 no bite, 1/7 treasure or boot.">
+                  <figcaption><b>L16 · Random results and testing</b><br>Uniform roll 1–7: 1 and 7 are no bite; 3–6 are fish. Roll 2 gives treasure once, then Old Boot. Probabilities are 4/7 fish, 2/7 no bite, 1/7 treasure or boot.</figcaption>
+                </figure><figure class="peekItem" style="margin:0">
+                  <img data-lb="1" src="images/school/L13_day_rollover.svg" width="1000" height="130" loading="lazy" alt="Starting at day 4 at 23:59:58, two clock ticks produce day 5 at 00:00:00.">
+                  <figcaption><b>L13 · Hours and days</b><br>Starting at day 4 at 23:59:58, two clock ticks produce day 5 at 00:00:00.</figcaption>
+                </figure></div>
+            </div>
+
+            <div class="card" id="tutorials" data-section-track="Lessons and tutorials" style="margin:18px 0">
+              <h2 class="sectionTitle">Lessons ↔ tutorials</h2>
+              <div class="lead" style="margin-top:6px">Each lesson builds on a tutorial from this site. Read the tutorial, then practise it here.</div>
+              <div class="mapGrid" role="img" aria-label="Which tutorial goes with which lessons: Getting Started L01 to L10, Day and Night L11 to L15, Fishing L16 to L18, Relationship L19 to L20.">
+                <div class="mapHead"><span class="lbl"></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span></div>
+                <div class="mapRow"><a href="./rpg-maker-getting-started.html">Getting Started <span style="font-weight:700;font-size:12.5px;color:#56606e">L01–L10</span></a><span class="mapCell u1 on" title="L01"></span><span class="mapCell u1 on" title="L02"></span><span class="mapCell u1 on" title="L03"></span><span class="mapCell u1 on" title="L04"></span><span class="mapCell u1 on" title="L05"></span><span class="mapCell u2 on" title="L06"></span><span class="mapCell u2 on" title="L07"></span><span class="mapCell u2 on" title="L08"></span><span class="mapCell u2 on" title="L09"></span><span class="mapCell u2 on" title="L10"></span><span class="mapCell u3" title="L11"></span><span class="mapCell u3" title="L12"></span><span class="mapCell u3" title="L13"></span><span class="mapCell u3" title="L14"></span><span class="mapCell u3" title="L15"></span><span class="mapCell u4" title="L16"></span><span class="mapCell u4" title="L17"></span><span class="mapCell u4" title="L18"></span><span class="mapCell u4" title="L19"></span><span class="mapCell u4" title="L20"></span></div><div class="mapRow"><a href="./rpg-maker-day-night-cycle-system.html">Day &amp; Night Cycle <span style="font-weight:700;font-size:12.5px;color:#56606e">L11–L15</span></a><span class="mapCell u1" title="L01"></span><span class="mapCell u1" title="L02"></span><span class="mapCell u1" title="L03"></span><span class="mapCell u1" title="L04"></span><span class="mapCell u1" title="L05"></span><span class="mapCell u2" title="L06"></span><span class="mapCell u2" title="L07"></span><span class="mapCell u2" title="L08"></span><span class="mapCell u2" title="L09"></span><span class="mapCell u2" title="L10"></span><span class="mapCell u3 on" title="L11"></span><span class="mapCell u3 on" title="L12"></span><span class="mapCell u3 on" title="L13"></span><span class="mapCell u3 on" title="L14"></span><span class="mapCell u3 on" title="L15"></span><span class="mapCell u4" title="L16"></span><span class="mapCell u4" title="L17"></span><span class="mapCell u4" title="L18"></span><span class="mapCell u4" title="L19"></span><span class="mapCell u4" title="L20"></span></div><div class="mapRow"><a href="./rpg-maker-fishing-minigame-system.html">Fishing Mini-Game <span style="font-weight:700;font-size:12.5px;color:#56606e">L16–L18</span></a><span class="mapCell u1" title="L01"></span><span class="mapCell u1" title="L02"></span><span class="mapCell u1" title="L03"></span><span class="mapCell u1" title="L04"></span><span class="mapCell u1" title="L05"></span><span class="mapCell u2" title="L06"></span><span class="mapCell u2" title="L07"></span><span class="mapCell u2" title="L08"></span><span class="mapCell u2" title="L09"></span><span class="mapCell u2" title="L10"></span><span class="mapCell u3" title="L11"></span><span class="mapCell u3" title="L12"></span><span class="mapCell u3" title="L13"></span><span class="mapCell u3" title="L14"></span><span class="mapCell u3" title="L15"></span><span class="mapCell u4 on" title="L16"></span><span class="mapCell u4 on" title="L17"></span><span class="mapCell u4 on" title="L18"></span><span class="mapCell u4" title="L19"></span><span class="mapCell u4" title="L20"></span></div><div class="mapRow"><a href="./rpg-maker-relationship-system-mechanic.html">Relationship System <span style="font-weight:700;font-size:12.5px;color:#56606e">L19–L20</span></a><span class="mapCell u1" title="L01"></span><span class="mapCell u1" title="L02"></span><span class="mapCell u1" title="L03"></span><span class="mapCell u1" title="L04"></span><span class="mapCell u1" title="L05"></span><span class="mapCell u2" title="L06"></span><span class="mapCell u2" title="L07"></span><span class="mapCell u2" title="L08"></span><span class="mapCell u2" title="L09"></span><span class="mapCell u2" title="L10"></span><span class="mapCell u3" title="L11"></span><span class="mapCell u3" title="L12"></span><span class="mapCell u3" title="L13"></span><span class="mapCell u3" title="L14"></span><span class="mapCell u3" title="L15"></span><span class="mapCell u4" title="L16"></span><span class="mapCell u4" title="L17"></span><span class="mapCell u4" title="L18"></span><span class="mapCell u4 on" title="L19"></span><span class="mapCell u4 on" title="L20"></span></div>
+                <div class="mapLegend"><span class="pill u1"><span>Foundations</span></span><span class="pill u2"><span>Events and display</span></span><span class="pill u3"><span>Game time</span></span><span class="pill u4"><span>Game systems</span></span></div>
+              </div>
+              <div class="callout info" style="margin-top:12px"><strong>Fishing note:</strong> the lessons follow <b>Fishing Lite V5</b> (Random 1–7). Older versions of the tutorial use 0–7, so keep one mapping per event.</div>
+            </div>
+
+            <div class="card" id="project" data-section-track="Final project" style="margin:18px 0">
+              <h2 class="sectionTitle">Final project: Night at the little pier</h2>
+              <figure class="imageCard" style="margin:12px 0 4px"><img data-lb="1" src="images/school/little-pier-night.jpg" width="1200" height="680" loading="lazy" alt="Night at the little pier: a hut with warm windows, an opening event tile, a time sign showing 18:00, an NPC, a night chest, a wooden pier with a lantern and Teacher Lolo dozing, and an optional fishing spot under the moon."></figure>
+              <div class="muted" style="font-size:13px; text-align:center; margin-bottom:6px">Concept map of the final project · an original Anya &amp; Lolo illustration</div>
+              <div class="lead" style="margin-top:6px"><span>Combine ideas from all four units in one small scene. Work over several visits, or replace the pier with your own setting.</span></div>
+              <div class="callout" style="margin-top:10px"><span>The core build needs no plugins, paid system or polished art. Build maps, a clock, a chest and one NPC; fishing and a picture HUD are optional.</span></div>
+              <div class="step" style="margin-top:10px"><div class="stepNum">1</div><div><div class="stepBody"><p>Make two simple maps, a pier and a hut, with transfers both ways. The player can cross the opening event tile and interact with objects.</p></div></div></div><div class="step" style="margin-top:10px"><div class="stepNum">2</div><div><div class="stepBody"><p>Initialize once: Day=1, Hours=17, Minutes=59, Seconds=58. A shared clock rolls seconds, minutes, hours and days; map changes do not reset it. Add a time-reading sign.</p></div></div></div><div class="step" style="margin-top:10px"><div class="stepNum">3</div><div><div class="stepBody"><p>A chest awards 50 gold once during 18:00–05:59, shows different text by day, and stays claimed after revisiting.</p></div></div></div><div class="step" style="margin-top:10px"><div class="stepNum">4</div><div><div class="stepBody"><p>Start the NPC at Trust=3, Friendship=0, Romance=0. Use L19’s four explicit choice rules; Cancel changes no scores.</p></div></div></div><div class="step" style="margin-top:10px"><div class="stepNum">5</div><div><div class="stepBody"><p>Give one gift when Friendship reaches 3, only once. Dialogue remains available and scores persist across map visits.</p></div></div></div>
+              <div class="miniRow"><a class="btn btnPrimary" href="./teacher-lolo-workbook.html#P01">See the full brief &amp; test log <span class="barr">➜</span></a></div>
+            </div>
+
+            <div class="card" id="path" data-section-track="Your path" style="margin:18px 0">
+              <h2 class="sectionTitle">Your learning path</h2>
+              <div class="lead" style="margin-top:6px">Watch, learn, practise, then build and share. Each step links to the next.</div>
+              <div class="flowCard">
+                <div class="flowTiles">
+                  <a class="flowTile u1" href="https://www.youtube.com/@Anya_and_Lolo" target="_blank" rel="noopener" style="text-decoration:none"><b>1</b><span class="ic" aria-hidden="true">🎬</span><span class="nm">Watch</span><span class="cmd">YouTube tutorials</span></a>
+                  <a class="flowTile u2" href="./index.html" style="text-decoration:none"><b>2</b><span class="ic" aria-hidden="true">🌐</span><span class="nm">Learn</span><span class="cmd">Written tutorials</span></a>
+                  <a class="flowTile u3" href="./teacher-lolo-workbook.html" style="text-decoration:none"><b>3</b><span class="ic" aria-hidden="true">📝</span><span class="nm">Practise</span><span class="cmd">Interactive workbook</span></a>
+                  <a class="flowTile u4" href="https://anya-and-lolo.itch.io/" target="_blank" rel="noopener" style="text-decoration:none"><b>4</b><span class="ic" aria-hidden="true">🎮</span><span class="nm">Build &amp; share</span><span class="cmd">itch.io &amp; Discord</span></a>
+                </div>
+                <p class="flowNote">Free systems and demos are on <a href="https://anya-and-lolo.itch.io/" target="_blank" rel="noopener">itch.io</a>. Questions, progress and finished projects are welcome in our <a href="https://discord.com/invite/4Pyb5SQTdn" target="_blank" rel="noopener">Discord</a>.</p>
+              </div>
+            </div>
+
+            <div class="card" id="faq" data-section-track="School FAQ" style="margin:18px 0">
+              <h2 class="sectionTitle">Questions</h2>
+              <div class="faqList"><details class="faqItem"><summary>Is it free?</summary><div class="faqAnswer"><p>Yes. All 20 lessons, the quizzes, homework, debug cards and the final project are free.</p></div></details><details class="faqItem"><summary>Do I need an account?</summary><div class="faqAnswer"><p>No. Everything runs in your browser. Quiz results and ticks are saved on this device only, so use the same browser to continue.</p></div></details><details class="faqItem"><summary>Which engine?</summary><div class="faqAnswer"><p>The lessons use standard RPG Maker MZ and MV event concepts. Older engines and plugin workflows may need small changes.</p></div></details><details class="faqItem"><summary>Where are the answers?</summary><div class="faqAnswer"><p>Right in the quizzes: pick an answer and Teacher Lolo shows the correct one with a short explanation. The PDF workbook has an answer key at the back.</p></div></details><details class="faqItem"><summary>The Fishing lessons say Random 1–7, the tutorial says 0–7?</summary><div class="faqAnswer"><p>The lessons follow Fishing Lite V5 (Random 1–7). Older tutorial versions used 0–7. Do not mix the two mappings in one event.</p></div></details></div>
+            </div>
+
+          </div>
+
+          <aside class="card tocCard">
+            <div class="toc">
+              <h2 class="sectionTitle" style="font-size:18px; margin:0">Quick jumps</h2>
+              <div class="lead" style="margin-top:4px">Sections on this page</div>
+              <div class="tocProgress" aria-hidden="true"><div class="tocProgressFill" id="tocProgressFill"></div></div>
+              <a href="javascript:void(0)" data-jump="how"><span>How it works</span><small>4 steps</small></a>
+              <a href="javascript:void(0)" data-jump="route"><span>Learning route</span><small>20 lessons</small></a>
+              <a href="javascript:void(0)" data-jump="practise"><span>Ways to practise</span><small>7 formats</small></a>
+              <a href="javascript:void(0)" data-jump="peek"><span>A peek inside</span><small>Diagrams</small></a>
+              <a href="javascript:void(0)" data-jump="tutorials"><span>Lessons ↔ tutorials</span><small>Map</small></a>
+              <a href="javascript:void(0)" data-jump="project"><span>Final project</span><small>P01</small></a>
+              <a href="javascript:void(0)" data-jump="path"><span>Your learning path</span><small>Next steps</small></a>
+              <a href="javascript:void(0)" data-jump="faq"><span>Questions</span><small>FAQ</small></a>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox" aria-hidden="true">
+          <div class="lightboxOverlay" data-close="1"></div>
+          <div class="lightboxPanel" role="dialog" aria-modal="true" aria-label="Image preview">
+            <div class="lightboxTop">
+              <div id="lightboxLabel">Preview</div>
+              <button class="lightboxClose" type="button" id="lightboxClose" aria-label="Close preview">✕</button>
+            </div>
+            <div class="lightboxStage">
+              <button class="lightboxNav lightboxPrev" type="button" id="lightboxPrev" aria-label="Previous image">‹</button>
+              <img class="lightboxImg" id="lightboxImg" alt="">
+              <button class="lightboxNav lightboxNext" type="button" id="lightboxNext" aria-label="Next image">›</button>
+            </div>
+            <div class="lightboxBottom" id="lightboxDots" aria-label="Image position indicators"></div>
+          </div>
+        </div>
+
+        
+
+        <section class="card" aria-labelledby="relatedHeading" style="margin-top:18px">
+          <h2 id="relatedHeading" style="margin:0 0 10px">Related RPG Maker tutorials</h2>
+          <ul style="margin:0;padding-left:1.1em;line-height:1.9">
+            <li><a href="./teacher-lolo-workbook.html">Student Workbook (Teacher Lolo&#x27;s School)</a></li>
+            <li><a href="./rpg-maker-getting-started.html">Getting Started with RPG Maker</a></li>
+            <li><a href="./rpg-maker-day-night-cycle-system.html">RPG Maker Day &amp; Night Cycle Tutorial</a></li>
+            <li><a href="./rpg-maker-fishing-minigame-system.html">RPG Maker Fishing Mini-Game Tutorial</a></li>
+            <li><a href="./rpg-maker-relationship-system-mechanic.html">RPG Maker Relationship System Tutorial</a></li>
+          </ul>
+        </section>
+
+        <div class="card footerV2">
+          <div class="footerHang">
+            <div class="footerHangIcon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.8 11.3 2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17"/><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"/><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"/></svg>
+            </div>
+            <div class="footerHangTitle">Want to hang out?</div>
+            <div class="footerHangSub">Join the <a href="https://discord.com/invite/4Pyb5SQTdn" target="_blank" rel="noopener">Discord</a>, or follow along on your favorite platform below.</div>
+          </div>
+
+          <div class="socialPanel">
+            <div class="socialGrid" aria-label="Social links">
+
+              <a class="socItem" href="https://www.youtube.com/@Anya_and_Lolo" target="_blank" rel="noopener" data-track="social_click" data-platform="youtube">
+                <span class="socBtn"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4.5" fill="#FF0000"/><path d="M10 8.6l6 3.4-6 3.4z" fill="#fff"/></svg></span>
+                <span class="socLabel">YouTube</span>
+              </a>
+
+              <a class="socItem" href="https://anya-and-lolo.itch.io/" target="_blank" rel="noopener" data-track="social_click" data-platform="itch">
+                <span class="socBtn itchBtn"><svg viewBox="11 12 26 24" fill="none"><path fill="#FF2449" d="M15.129 13.1335C14.0821 13.7551 12.0195 16.1245 12 16.746V17.7745C12 19.0783 13.2188 20.2243 14.3253 20.2243C15.6539 20.2243 16.761 19.1231 16.761 17.8162C16.761 19.1231 17.8301 20.2243 19.1589 20.2243C20.4877 20.2243 21.5225 19.1231 21.5225 17.8162C21.5225 19.1231 22.6592 20.2243 23.9879 20.2243H24.0121C25.3409 20.2243 26.4776 19.1231 26.4776 17.8162C26.4776 19.1231 27.5124 20.2243 28.8411 20.2243C30.1699 20.2243 31.239 19.1231 31.239 17.8162C31.239 19.1231 32.3462 20.2243 33.6747 20.2243C34.7812 20.2243 36 19.0785 36 17.7745V16.746C35.9805 16.1244 33.9179 13.7549 32.8713 13.1335C29.6175 13.0193 27.3618 12.9995 23.9999 13C20.6381 13.0003 16.055 13.0528 15.1287 13.1335H15.129ZM21.5057 19.6102C21.3786 19.8317 21.2212 20.0343 21.0381 20.2122C20.5365 20.7026 19.849 21.0067 19.0911 21.0067C18.362 21.0074 17.6611 20.7218 17.1399 20.2119C16.9582 20.0339 16.8201 19.8435 16.6936 19.6219L16.6931 19.6223C16.5666 19.8443 16.3906 20.0345 16.2085 20.2127C15.6873 20.7223 14.9863 21.0076 14.2573 21.007C14.166 21.007 14.0709 20.9818 13.9941 20.9554C13.8872 22.0677 13.8422 23.1306 13.8263 23.9057L13.8261 23.9101C13.8241 24.3037 13.8221 24.6273 13.8202 25.077C13.8407 27.4107 13.589 32.6411 14.8491 33.9262C16.8019 34.3815 20.395 34.5888 23.9998 34.5901H24.0004C27.6051 34.5888 31.1982 34.3815 33.1509 33.9262C34.4111 32.641 34.1594 27.4106 34.18 25.0769C34.1778 24.6273 34.176 24.3037 34.1741 23.91L34.1737 23.9056C34.158 23.1303 34.1129 22.0674 34.006 20.9551C33.9292 20.9815 33.8342 21.0068 33.7428 21.0068C33.0138 21.0074 32.3128 20.7221 31.7916 20.2125C31.6095 20.0343 31.4334 19.8442 31.307 19.6221L31.3064 19.6217C31.1798 19.8433 31.0418 20.0337 30.8601 20.2117C30.339 20.7215 29.6381 21.0071 28.909 21.0063C28.1512 21.0063 27.4636 20.7022 26.962 20.2119C26.7789 20.034 26.6215 19.8313 26.4945 19.6099C26.3688 19.8311 26.2129 20.0337 26.0312 20.2119C25.51 20.7217 24.809 21.0072 24.0799 21.0064C24.0535 21.0064 24.0271 21.0053 24.0007 21.0045H24C23.9736 21.0053 23.9472 21.0064 23.9205 21.0064C23.1914 21.0072 22.4903 20.7218 21.9691 20.212C21.7876 20.0338 21.6316 19.8311 21.506 19.61L21.5057 19.6102ZM19.5019 22.2013L19.5017 22.2022H19.5032C20.2967 22.2038 21.0016 22.2022 21.875 23.1555C22.5625 23.0834 23.2808 23.0474 23.9997 23.0485H24.0003C24.7192 23.0475 25.4375 23.0834 26.1251 23.1555C26.9985 22.2021 27.7034 22.2037 28.4969 22.2022H28.4983L28.4981 22.2013C28.8731 22.2013 30.3728 22.2013 31.4178 25.1362L32.5402 29.1626C33.372 32.158 32.2739 32.2313 30.9042 32.2338C28.8729 32.1583 27.7481 30.6831 27.7481 29.2081C26.6237 29.3924 25.312 29.4846 24.0002 29.4846H23.9996C22.6878 29.4846 21.376 29.3924 20.2517 29.2081C20.2517 30.6831 19.1269 32.1583 17.0957 32.2338C15.7259 32.2313 14.6279 32.1581 15.4597 29.1626L16.5824 25.1363C17.6274 22.2014 19.1271 22.2014 19.5021 22.2014L19.5019 22.2013ZM23.9997 24.5078V24.5084C23.9978 24.5103 21.8613 26.4725 21.4772 27.1703L22.8763 27.1143V28.3344C22.8763 28.3915 23.4377 28.3682 23.9997 28.3422H24.0003C24.5622 28.3682 25.1236 28.3915 25.1236 28.3344V27.1143L26.5227 27.1703C26.1385 26.4725 24.0002 24.5084 24.0002 24.5084V24.5078L23.9999 24.508L23.9997 24.5078Z"/></svg></span>
+                <span class="socLabel">Itch</span>
+              </a>
+
+              <a class="socItem" href="https://www.patreon.com/anya_and_lolo" target="_blank" rel="noopener" data-track="social_click" data-platform="patreon">
+                <span class="socBtn patreonBtn"><svg viewBox="0 0 38 42"><circle cx="24.5" cy="14" r="13" fill="#111"/><rect x="2" y="1" width="7.5" height="40" fill="#111"/></svg></span>
+                <span class="socLabel">Patreon</span>
+              </a>
+
+              <a class="socItem" href="https://www.instagram.com/anya_and_lolo" target="_blank" rel="noopener" data-track="social_click" data-platform="instagram">
+                <span class="socBtn"><svg viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#E1306C" stroke="none"/></svg></span>
+                <span class="socLabel">Insta</span>
+              </a>
+
+              <a class="socItem" href="https://tiktok.com/@anya_and_lolo" target="_blank" rel="noopener" data-track="social_click" data-platform="tiktok">
+                <span class="socBtn"><svg viewBox="0 0 24 24" fill="#111"><path d="M16.5 3c.4 2 1.7 3.4 3.5 3.6V9c-1.3 0-2.5-.4-3.5-1.1v6.4c0 3.1-2.3 5.3-5.2 5.3S6 17.4 6 14.5s2.3-5.2 5.2-5.2c.3 0 .6 0 .9.1v2.5c-.3-.1-.6-.2-.9-.2-1.5 0-2.6 1.2-2.6 2.7s1.1 2.7 2.6 2.7 2.7-1.2 2.7-2.8V3z"/></svg></span>
+                <span class="socLabel">TikTok</span>
+              </a>
+
+              <a class="socItem" href="https://www.facebook.com/316257814895497" target="_blank" rel="noopener" data-track="social_click" data-platform="facebook">
+                <span class="socBtn"><svg viewBox="0 0 24 24" fill="#1877F2"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.8 3.7-3.8 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.5V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></span>
+                <span class="socLabel">Facebook</span>
+              </a>
+
+              <a class="socItem" href="https://bsky.app/profile/anya-and-lolo.itch.io" target="_blank" rel="noopener" data-track="social_click" data-platform="bluesky">
+                <span class="socBtn blueskyBtn"><svg viewBox="0 0 24 24" fill="#1185FE"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.479 0-.689-.139-1.86-.902-2.203-.659-.299-1.664-.621-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8z"/></svg></span>
+                <span class="socLabel">Bluesky</span>
+              </a>
+
+              <a class="socItem" href="https://x.com/Anya_and_Lolo" target="_blank" rel="noopener" data-track="social_click" data-platform="x">
+                <span class="socBtn"><svg viewBox="0 0 24 24" fill="#111"><path d="M17.7 3h2.7l-5.9 6.8L21.5 21h-5.4l-4.2-5.6L7 21H4.3l6.3-7.3L3 3h5.5l3.8 5.1L17.7 3zm-1 16.4h1.5L8 4.5H6.4l10.3 14.9z"/></svg></span>
+                <span class="socLabel">X</span>
+              </a>
+
+              <a class="socItem" href="https://www.pixiv.net/en/users/105118068" target="_blank" rel="noopener" data-track="social_click" data-platform="pixiv">
+                <span class="socBtn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#0096FA"/><text x="12" y="16.5" font-size="12" font-weight="900" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif">P</text></svg></span>
+                <span class="socLabel">Pixiv</span>
+              </a>
+
+              <a class="socItem" href="https://anya-and-lolo.booth.pm/" target="_blank" rel="noopener" data-track="social_click" data-platform="booth">
+                <span class="socBtn"><img src="../images/booth.ico" alt="" width="30" height="30" loading="lazy"></span>
+                <span class="socLabel">Booth</span>
+              </a>
+
+            </div>
+          </div>
+
+          <div class="footTP"><a href="../terms.html">Terms</a><span class="sep">|</span><a href="../privacy.html">Privacy</a><span class="sep">|</span><a href="https://anya-and-lolo.itch.io/genie" target="_blank" rel="noopener">Contact</a></div>
+          <div class="footCopy">© <span id="year"></span> Anya &amp; Lolo</div>
+        </div>
+      </section>
+    </main>
+  
+  <script>
+  (function(){
+    var P = null; try { P = JSON.parse(localStorage.getItem("loloSchoolProgress") || "null"); } catch(e){}
+    var passed = (P && P.passed) || {}, n = 0, next = null;
+    for (var i = 1; i <= 20; i++) { var id = "L" + (i < 10 ? "0" : "") + i; if (passed[id]) n++; else if (!next) next = id; }
+    if (!n) return;
+    var b = document.getElementById("continueBtn"), t = document.getElementById("progNote");
+    if (b) { b.href = "./teacher-lolo-workbook.html#" + (next || "P01"); b.innerHTML = (next ? "Continue with " + next : "Try the final project") + ' <span class="barr">➜</span>'; }
+    if (t) t.textContent = "Your progress: " + n + " / 20 lessons passed";
+  })();
+  </script>
+</body>
+</html>

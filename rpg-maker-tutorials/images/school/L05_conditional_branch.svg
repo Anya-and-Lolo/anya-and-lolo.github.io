@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="154" viewBox="0 0 1000 154">
+<style>text{font-family:sans-serif}</style>
+<rect width="1000" height="154" fill="white"/>
+<rect x="20" y="43" width="290" height="64" rx="9" fill="#EFF5F4" stroke="#CBD5D9" stroke-width="1.4"/>
+
+<text x="165.0" y="77.5" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">Has the key?</text>
+<polyline points="310,75 490,75 490,32 675,32" fill="none" stroke="#243746" stroke-width="2"/>
+<polyline points="666,27 675,32 666,37" fill="none" stroke="#243746" stroke-width="2"/>
+<polyline points="490,75 490,121 675,121" fill="none" stroke="#243746" stroke-width="2"/>
+<polyline points="666,116 675,121 666,126" fill="none" stroke="#243746" stroke-width="2"/>
+<text x="565" y="15" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="400" fill="#243746">Yes</text>
+<text x="565" y="104" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="400" fill="#243746">No</text>
+<rect x="690" y="7" width="290" height="50" rx="9" fill="#4E9C8C" stroke="#4E9C8C" stroke-width="1.4"/>
+<text x="835.0" y="32" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="white">Transfer</text>
+<rect x="690" y="96" width="290" height="50" rx="9" fill="#EFF5F4" stroke="#CBD5D9" stroke-width="1.4"/>
+<text x="835.0" y="121" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#243746">Locked text</text>
+</svg>

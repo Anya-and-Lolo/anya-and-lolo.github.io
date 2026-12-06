@@ -145,4 +145,19 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://anya-and-lolo.github.io/rpg-maker-tutorials/teacher-lolo-school.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://anya-and-lolo.github.io/rpg-maker-tutorials/teacher-lolo-workbook.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://anya-and-lolo.github.io/lolos-lounge.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

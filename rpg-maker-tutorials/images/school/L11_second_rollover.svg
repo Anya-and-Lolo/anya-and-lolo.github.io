@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="133" viewBox="0 0 1000 133">
+<style>text{font-family:sans-serif}</style>
+<rect width="1000" height="133" fill="white"/>
+<rect x="20" y="17" width="245" height="74" rx="9" fill="#EFF5F4" stroke="#CBD5D9" stroke-width="1.4"/>
+<text x="142.5" y="42" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#243746">Seconds = 59</text>
+<text x="142.5" y="71" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">Current</text>
+<polyline points="275,54 365,54" fill="none" stroke="#243746" stroke-width="2"/>
+<polyline points="356,49 365,54 356,59" fill="none" stroke="#243746" stroke-width="2"/>
+<text x="320" y="27" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#243746">+1</text>
+<rect x="380" y="17" width="245" height="74" rx="9" fill="#EFF5F4" stroke="#CBD5D9" stroke-width="1.4"/>
+<text x="502.5" y="42" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#243746">Seconds = 60</text>
+<text x="502.5" y="71" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">At limit</text>
+<polyline points="635,54 725,54" fill="none" stroke="#243746" stroke-width="2"/>
+<polyline points="716,49 725,54 716,59" fill="none" stroke="#243746" stroke-width="2"/>
+<rect x="740" y="17" width="240" height="74" rx="9" fill="#4E9C8C" stroke="#4E9C8C" stroke-width="1.4"/>
+<text x="860.0" y="42" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="white">Seconds = 0</text>
+<text x="860.0" y="71" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="white">Minutes +1</text>
+<text x="500" y="115" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="400" fill="#243746">Carry and reset in the same branch</text>
+</svg>
